@@ -15,7 +15,7 @@ Open `index.html` in a browser. No build step, account or server is required. Qu
 
 ## Content notes
 
-Current-affairs cards are dated and linked to their source. The current set is a selected 2025 sample, not a live news feed. Review and update it regularly before using it as an exam-preparation digest. Core static GS questions should also be checked against the teacher's preferred syllabus and reference material.
+Current-affairs cards are dated and linked to their source. The current set is a selected December 2026 sample, not a live news feed. Review and update it regularly before using it as an exam-preparation digest. Core static GS questions should also be checked against the teacher's preferred syllabus and reference material.
 
 ## Update content
 
