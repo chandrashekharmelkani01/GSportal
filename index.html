@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#153a35" />
+  <meta name="description" content="A focused Uttarakhand GS learning portal with topic-wise MCQ practice and state current affairs." />
+  <title>Pahad Pathshala â€” Uttarakhand GS, made clear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Pahad Pathshala home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 37 18 14l8 13 5-8 13 18H4Z" fill="currentColor"/><path d="m14 21 4-7 8 13-4-4-5 4-3-6Zm17-2 4 5-4-2-3 4-2-3 5-4Z" fill="#d6e6c8"/></svg></span>
+        <span><strong>Pahad Pathshala</strong><small>UTTARAKHAND GS</small></span>
+      </a>
+      <div class="nav-label">LEARN</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-nav="home"><span class="nav-icon">âŒ‚</span> Overview</a>
+        <a href="#topics" class="nav-link" data-nav="topics"><span class="nav-icon">â–¤</span> Study topics</a>
+        <a href="#quiz" class="nav-link" data-nav="quiz"><span class="nav-icon">â—‰</span> Practice quiz <span class="nav-count">12</span></a>
+        <a href="#current-affairs" class="nav-link" data-nav="current-affairs"><span class="nav-icon">â—·</span> Current affairs <span class="nav-dot"></span></a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-icon">âœ¦</span>
+        <strong>A little every day</strong>
+        <p>Small steps through the hills add up.</p>
+        <div class="week-dots" aria-label="Weekly study tracker"><i class="done">M</i><i class="done">T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i></div>
+      </div>
+      <div class="sidebar-bottom"><span class="avatar">PP</span><div><strong>Your study space</strong><small>Progress saved on this device</small></div><span class="more">Â·Â·Â·</span></div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Open navigation">â˜°</button>
+        <div class="breadcrumb">Your classroom <span>/</span> <b>Overview</b></div>
+        <div class="top-actions"><span class="today-label">TODAYâ€™S LEARNING</span><span class="streak"><span>âœ¦</span> <b id="streakCount">1</b> day streak</span><button class="profile-button" aria-label="Student profile">A</button></div>
+      </header>
+      <div class="page-wrap">
+        <section class="welcome-row">
+          <div><div class="eyebrow"><span class="sun-dot"></span> YOUR UTTARAKHAND GS CLASSROOM</div><h1>Namaste, <em>learner.</em></h1><p class="welcome-sub">Build your understanding of Uttarakhand, one topic at a time.</p></div>
+          <div class="date-chip"><span>â—·</span><div><small>YOUR NEXT STEP</small><strong>10 minutes of practice</strong></div><span class="date-arrow">â†—</span></div>
+        </section>
+        <section class="hero-card">
+          <div class="hero-copy"><div class="hero-kicker"><span class="hero-spark">âœ¦</span> A STATE WORTH KNOWING</div><h2>From the Himalaya<br/>to your <span>answer sheet.</span></h2><p>Learn the people, places and stories that make Uttarakhand unique.</p><a class="hero-button" href="#topics">Explore your syllabus <span>â†’</span></a></div>
+          <div class="hero-visual" aria-hidden="true"><div class="sun"></div><div class="ridge ridge-back"></div><div class="ridge ridge-mid"></div><div class="ridge ridge-front"></div><div class="river"></div><div class="hero-stamp"><span>30Â°</span><small>UTTARAKHAND<br/>HIMALAYA</small></div><div class="hero-caption">LAND OF THE<br/><b>DEV BHUMI</b></div></div>
+          <div class="hero-index">01 <span>â€”</span> 04</div>
+        </section>
+        <section class="stats-row" aria-label="Your learning progress">
+          <div class="stat-card progress-stat"><div class="stat-icon green">â—’</div><div><span class="stat-name">TOPICS EXPLORED</span><strong><span id="topicsDone">0</span><small> / 6</small></strong></div><div class="mini-progress"><span id="topicProgress"></span></div></div>
+          <div class="stat-card"><div class="stat-icon amber">âœ§</div><div><span class="stat-name">QUIZ ACCURACY</span><strong><span id="accuracy">â€”</span><small id="accuracySuffix"></small></strong></div><div class="stat-foot">Answer a quiz to see your score</div></div>
+          <div class="stat-card"><div class="stat-icon blue">â—Ž</div><div><span class="stat-name">QUESTIONS ANSWERED</span><strong><span id="answered">0</span></strong></div><div class="stat-foot">Your practice adds up</div></div>
+        </section>
+        <section class="section-block" id="topics">
+          <div class="section-heading"><div><div class="section-overline">YOUR STUDY MAP <span>âœ¦</span></div><h2>Explore by topic</h2></div><a class="text-link" href="#quiz">See all quizzes <span>â†’</span></a></div>
+          <div class="topic-grid" id="topicGrid"></div>
+        </section>
+        <section class="practice-banner" id="quiz"><div class="practice-emblem">âœ¦</div><div class="practice-copy"><div class="section-overline">READY WHEN YOU ARE</div><h2>Put your learning to the test.</h2><p>Pick a topic, take a short quiz and get an explanation for every answer.</p></div><button class="dark-button" id="startMixed">Start a mixed quiz <span>â†’</span></button><div class="practice-decoration">01<br/><span>â€”</span><br/>12</div></section>
+        <section class="section-block current-section" id="current-affairs">
+          <div class="section-heading"><div><div class="section-overline">THE STATE, IN THE NEWS <span>âœ¦</span></div><h2>Current affairs</h2></div><span class="updated-label"><i></i> SELECTED STATE UPDATES Â· 2025</span></div>
+          <div class="affairs-grid" id="affairsGrid"></div>
+        </section>
+        <footer><a class="footer-brand" href="#home">Pahad Pathshala</a><span>Study local. Think wide.</span><a href="#current-affairs">Sources & updates â†‘</a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="quiz-overlay" id="quizOverlay" aria-hidden="true"><section class="quiz-panel" role="dialog" aria-modal="true" aria-labelledby="quizTitle"><button class="close-quiz" id="closeQuiz" aria-label="Close quiz">Ã—</button><div class="quiz-top"><div class="quiz-brand"><span class="brand-mark small-mark">âœ¦</span><span>PAHAD PATHSHALA <small>TOPIC PRACTICE</small></span></div><span class="quiz-topic-pill" id="quizTopic"></span></div><div class="quiz-progress"><span id="quizProgress"></span></div><div class="quiz-meta"><span id="questionNumber">QUESTION 1 OF 5</span><span>â—· <b id="quizTimer">00:00</b></span></div><div id="quizBody"></div><div class="quiz-footer"><span><b>Tip:</b> Read each option carefully.</span><button id="nextQuestion" class="dark-button" disabled>Check answer <span>â†’</span></button></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
