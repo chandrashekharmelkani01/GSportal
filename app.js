@@ -34,9 +34,9 @@ const topics = [
 ];
 
 const affairs = [
-  {tag:'STATEHOOD',date:'09 NOV 2025',title:'Uttarakhand marks 25 years as a state',text:'The silver jubilee celebrations highlighted the stateâ€™s journey since its formation on 9 November 2000, alongside announcements focused on development and heritage.',url:'https://governoruk.gov.in/07-11-2025-governor-takes-salute-at-ceremonial-parade-during-the-state-foundation-day-silver-jubilee-celebrations/',source:'Lok Bhavan Uttarakhand'},
-  {tag:'ENVIRONMENT',date:'07 NOV 2025',title:'Special scheme announced for traditional water sources',text:'A conservation scheme was announced for the protection, rejuvenation and beautification of traditional water sources such as dharas and naulas.',url:'https://governoruk.gov.in/07-11-2025-governor-takes-salute-at-ceremonial-parade-during-the-state-foundation-day-silver-jubilee-celebrations/',source:'Lok Bhavan Uttarakhand'},
-  {tag:'GOVERNANCE',date:'10 DEC 2025',title:'Cabinet approves free online coaching plan',text:'The state cabinet approved the Mukhyamantri Yuva Bhavishya Nirman Yojana for free online coaching to help students prepare for competitive and entrance examinations.',url:'https://currentuttarakhand.com/?p=39665',source:'Cabinet decision summary'}
+  {tag:'GOVERNANCE',date:'15 DEC 2026',title:'Cabinet clears 26 proposals',text:'A cabinet meeting chaired by Chief Minister Pushkar Singh Dhami approved 26 proposals spanning education, employment, womenâ€™s livelihoods, healthcare and infrastructure.',url:'https://newsable.asianetnews.com/amp/india/uttarakhand-cabinet-approves-26-major-proposals-for-public-welfare-articleshow-xfv2iby',source:'ANI'},
+  {tag:'EDUCATION',date:'15 DEC 2026',title:'Tablet support approved for students',text:'The approved measures include direct benefit grants of â‚¹12,000 for students in government colleges and universities, and â‚¹10,000 for Class 12 students, for tablet purchases.',url:'https://newsable.asianetnews.com/amp/india/uttarakhand-cabinet-approves-26-major-proposals-for-public-welfare-articleshow-xfv2iby',source:'ANI'},
+  {tag:'RURAL LIVELIHOODS',date:'15 DEC 2026',title:'Village guardsâ€™ monthly honorarium raised',text:'The cabinet approved an increase in the honorarium for Gram Praharis from â‚¹2,000 to â‚¹3,000 per month, according to the official statement reported by ANI.',url:'https://newsable.asianetnews.com/amp/india/uttarakhand-cabinet-approves-26-major-proposals-for-public-welfare-articleshow-xfv2iby',source:'ANI'}
 ];
 
 const storageKey='pahad-pathshala-v1';
